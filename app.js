@@ -225,12 +225,8 @@
       return '<span class="avatar-dot" title="' + esc(name) + '">' + esc(name.slice(0, 1).toUpperCase()) + "</span>";
     }).join("");
 
-    hero.innerHTML = '<div class="hero-art" aria-hidden="true"><svg viewBox="0 0 800 220" preserveAspectRatio="none">' +
-      '<circle cx="670" cy="52" r="78" fill="#FFFFFF" opacity="0.22"/>' +
-      '<path d="M0 175 Q140 110 290 155 T590 130 T800 165 L800 220 L0 220 Z" fill="#FFFFFF" opacity="0.18"/>' +
-      '<path d="M0 195 Q200 140 420 185 T800 155 L800 220 L0 220 Z" fill="#FFFFFF" opacity="0.15"/>' +
-      '<path d="M60 65 Q240 20 420 75 T740 45" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 6" opacity="0.5"/>' +
-      "</svg></div>" +
+    var heroImg = ({ "lisbon-2026": "lisbon", "amalfi-2026": "amalfi", "kyoto-2026": "kyoto" })[t.id] || "default";
+    hero.innerHTML = '<img class="hero-photo" src="assets/images/' + heroImg + '.webp" alt="' + esc(t.destination) + '" width="1200" height="800" /><div class="hero-shade"></div>' +
       '<div class="hero-content"><div class="hero-eyebrow"><span>' + esc(t.destination) + "</span><span>•</span><span>" + t.days + " Days</span></div>" +
       "<h1>" + esc(t.title) + "</h1>" +
       '<div class="hero-meta"><span>' + esc(t.dateRange) + "</span><span>" + t.travelers.length + " Travelers (" + esc(t.travelers.join(", ")) + ")</span></div></div>" +

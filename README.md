@@ -10,6 +10,10 @@ A mobile-first travel planning web application designed and built by **Donna Rei
 - **Group Expense Splitter**: EUR expense tracking with live per-person balances and an automatic minimal **"Who owes whom"** settlement summary.
 - **Interactive Route Map & Packing Checklist**: Clickable SVG route map displaying day stop details alongside a categorized packing checklist with live progress tracking.
 
+## Photography
+
+Destination photos are locally bundled in assets/images (sourced from Wikimedia Commons under Creative Commons licences).
+
 ## Built With
 
 - HTML5
